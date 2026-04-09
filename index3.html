@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <p>Click the button to evaluate/execute JavaScript code/expressions.</p>
+    <button onclick="myFunction()">Click Me!</button>
+    <p id="result"></p><br><br>
+
+    <script>
+        function myFunction(){
+            var x = 25;
+            var y = 5;
+            var a = eval("x + y") + "<br>";
+            var b = eval("x - y") + "<br>";
+            var c = eval("2 * 5") + "<br>";
+
+            var res = a + b +c;
+            document.getElementById("result").innerHTML = res;
+        }
+    </script>
+</body>
+</html>

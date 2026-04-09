@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <p>Multiply every element in the array with 10:</p>
+    <p id="product_value"></p>
+
+    <script>
+        var numbers = [56, 29, 66, 97];
+
+        function mul(num) {
+            return num * 10;
+        }
+        var newarray = numbers.map(mul)
+        document.getElementById("product_value").innerHTML = newarray;
+    </script>
+</body>
+</html>
